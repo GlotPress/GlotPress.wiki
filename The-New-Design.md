@@ -57,7 +57,8 @@ Gallery: https://cloudup.com/cAu_36T-Kx9
 
 ### translate.wordpress.org
 
-Gallery: https://cloudup.com/cKAAndForhQ
+Gallery: https://cloudup.com/cKAAndForhQ  
+Explanations: https://cloudup.com/czo31-aTsTE
 
 #### Locales
 ![](https://cldup.com/6auRJofLCg.png)
