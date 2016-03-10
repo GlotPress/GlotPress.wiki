@@ -37,3 +37,14 @@ Gallery: https://cloudup.com/cnfG9qZlskz
 
 ### Locales
 ![](https://cldup.com/psRIXhuuZK.png)
+
+
+## Design from other Tools
+
+Gallery: https://cloudup.com/cAu_36T-Kx9
+
+### Pontoon: Locale
+![](https://cldup.com/n1Wjx1q3wj.png)
+
+### Pontoon: Translations + Add Form
+![](https://cldup.com/4jbcBXhuJw.png)
