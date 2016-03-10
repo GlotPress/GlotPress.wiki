@@ -43,12 +43,27 @@ Gallery: https://cloudup.com/cnfG9qZlskz
 ![](https://cldup.com/psRIXhuuZK.png)
 
 
-## Design by other Tools
+## Design by other Tools/Platforms
+
+#### Pontoon
 
 Gallery: https://cloudup.com/cAu_36T-Kx9
 
-### Pontoon: Locale
+#### Locale
 ![](https://cldup.com/n1Wjx1q3wj.png)
 
-### Pontoon: Translations + Add Form
+#### Translations + Add Form
 ![](https://cldup.com/4jbcBXhuJw.png)
+
+#### translate.wordpress.org
+
+Gallery: https://cloudup.com/cKAAndForhQ
+
+#### Locales
+![](https://cldup.com/6auRJofLCg.png)
+
+#### Locale
+![](https://cldup.com/hF0aoSmjgG.png)
+
+#### Locale Project
+![](https://cldup.com/-G0D_D9jc3.png)
