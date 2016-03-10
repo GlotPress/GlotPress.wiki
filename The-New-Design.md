@@ -45,7 +45,7 @@ Gallery: https://cloudup.com/cnfG9qZlskz
 
 ## Design by other Tools/Platforms
 
-#### Pontoon
+### Pontoon
 
 Gallery: https://cloudup.com/cAu_36T-Kx9
 
@@ -55,7 +55,7 @@ Gallery: https://cloudup.com/cAu_36T-Kx9
 #### Translations + Add Form
 ![](https://cldup.com/4jbcBXhuJw.png)
 
-#### translate.wordpress.org
+### translate.wordpress.org
 
 Gallery: https://cloudup.com/cKAAndForhQ
 
