@@ -1,4 +1,4 @@
-[Current Design](#current-design) | [Design by other Tools](#design-by-other-tools)
+[Current Design](#current-design) | [Design by other Tools](#design-by-other-toolsplatforms)
 
 ----
 
