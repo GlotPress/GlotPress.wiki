@@ -1,3 +1,7 @@
+[Current Design](#current-design) | [Design by other Tools](#design-by-other-tools)
+
+----
+
 ## Current Design
 
 Gallery: https://cloudup.com/cnfG9qZlskz
@@ -39,7 +43,7 @@ Gallery: https://cloudup.com/cnfG9qZlskz
 ![](https://cldup.com/psRIXhuuZK.png)
 
 
-## Design from other Tools
+## Design by other Tools
 
 Gallery: https://cloudup.com/cAu_36T-Kx9
 
