@@ -65,7 +65,7 @@ An overview of all GlotPress projects' progress in a given language. I won't go 
         * Number of untranslated strings
         * Number of waiting strings
 
-(can't add screenshot here currently)
+(can't add screenshot here currently, help?)
 
 ## Projects
 
@@ -108,13 +108,13 @@ The overview of an individual project or sub-project, showing sub-projects and e
     * Number of fuzzy strings
     * Number of waiting strings
 
-Project with Sub-Project
+**Project with Sub-Project**
 ![](https://cldup.com/1ZpLTVuNzQ.png)
 
-Project with Sub-Project and Project Actions
+**Project with Sub-Project and Project Actions**
 ![](https://cldup.com/uhKePsGm9s.png)
 
-Project without Sub-Projects
+**Project without Sub-Projects**
 ![](https://cldup.com/fMeYyxNGst.png)
 
 ## Project Edit
@@ -215,7 +215,7 @@ The main table containing individual strings.
     * Show current page
     * List nearby pages
     * Show link to last page
-* Legend (show color legend for string table
+* Legend (show color legend for string table)
     * Current (green)
     * Waiting (yellow)
     * Fuzzy (orange)
@@ -332,12 +332,94 @@ Translation submit form and editing capabilities.
 
 ![](https://cldup.com/jcVffmL_q8.png)
 
-### Glossary for a Language
+## Glossary
+
+The glossary for any translation set.
+
+**Features**
+* Breadcrumbs
+* Page title including project name and locale
+* Edit glossary (links to [Edit Glossary](#create-glossary), anchor)
+* Glossary description (can include HTML)
+* Tools
+    * Import (import glossary, anchor)
+    * Export as CSV (export glossary, anchor)
+* Create entry (see [Edit Glossary Entry](#edit-glossary-entry))
+
+### Create Glossary
+
+The add/edit screen for a translation set glossary.
+
+**Features**
+* Breadcrumbs
+* Page title
+* Form
+    * Description (optional (label)
+        * Description
+    * Description textarea (textarea)
+    * Create (submit)
+    * Cancel (anchor)
+
+### Glossary Table
+
+The table of glossary entries.
+
+**Features**
+* Header
+    * Item
+    * Part of speech
+    * Translation
+    * Comments
+    * "–" (View Details) (anchor)
+* Entry row
+    * Original term (plain text)
+    * Part of speech (grammatical class) (plain text)
+    * Translation specification (plain text)
+    * Translation specification (plain text)
+    * Details (open [Edit Glossary Entry](#edit-glossary-entry)) (anchor)
+    * Main action: View Details (double-click row)
+
+### Edit Glossary Entry
+
+The form to edit an existing glossary or add a new one. The two are the same, except the add entry form doesn't have the Meta section, the color coding is different, it has an "Create an entry" label, and the add entry form is always open.
+
+**Features**
+* Label ("Create an entry") (only for create entry form)
+* Color coding (only for edit entry form) (green)
+* Original term
+    * Original term (label)
+    * Term textfield (text)
+* Part of speech
+    * Part of speech (label)
+    * Part of speech (select)
+        * (list grammatical classes)
+* Comments
+    * Comments (label)
+    * Comments textarea (textarea)
+* Translation
+    * Translation (label)
+    * Translation textfield (text)
+* Meta
+    * Meta (label)
+    * Last modified
+        * Last modified (label)
+        * Date
+        * Timestamp
+        * (no Time zone)
+    * By...
+        * (no label)
+        * Name/Username (no link)
+    * Actions
+        * Actions (label)
+        * Delete (button)
+* Save OR Create (submit)
+* Cancel (only for Edit form) (anchor)
+
+**Glossary overview and create form**
 ![](https://cldup.com/2c8huqGW2b.png)
 
-### Glossary Entry Create Form
+**Glossary entry edit form**
 ![](https://cldup.com/WekEUX8s2C.png)
-
 
 ## Design by other Tools/Platforms
 
