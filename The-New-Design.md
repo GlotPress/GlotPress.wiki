@@ -441,6 +441,17 @@ Gallery: https://cloudup.com/cAu_36T-Kx9
 
 ### translate.wordpress.org
 
+
+### Crowdin
+
+Gallery: https://cloudup.com/cEptYovz0C5
+
+#### Editor
+
+![](https://cldup.com/8jeIrvYH3a.png)
+
+### translate.wordpress.org
+
 Gallery: https://cloudup.com/cKAAndForhQ  
 Explanations: https://cloudup.com/czo31-aTsTE
 
