@@ -18,7 +18,9 @@ This document aims to list all UI elements and functions contained in the curren
 
 Gallery: https://cloudup.com/cnfG9qZlskz
 
-## Profile
+## Profile (Settings)
+
+![](https://cldup.com/QLNe4PXe1m.png)
 
 (Not sure what goes in a profile, will update this section.)
 
