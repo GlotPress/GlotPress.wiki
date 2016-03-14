@@ -9,20 +9,70 @@ This document aims to list all UI elements and functions contained in the curren
 ## Hierarchy
 
 * Profile (?)
-* [Locales](#locales)
+* [Locale](#locale)
 * [Projects](#projects)
     * [Project](#project)
-        * [Sub-project](#project)
-            * [Translations](#translations) ("language", "locale", string list)
-                * [Individual string](#string)
+    * [Sub-project](#project)
+        * [Translations](#translations) ("language", "locale", string list)
+            * [Individual string](#string)
 
 Gallery: https://cloudup.com/cnfG9qZlskz
+
+## Profile
+
+(Not sure what goes in a profile, will update this section.)
+
+## Locale
+
+An overview of all locales and languages for the entire GlotPress install.
+
+**Features**
+* Breadcrumbs
+* Page title
+* Filter
+    * Filter label
+    * Search box (text)
+    * Submit (by pressing Enter)
+* Locale/language table
+    * Header
+        * Name (in English) (label)
+        * Native name (label)
+        * Language code (label)
+    * Item row
+        * Language name in English (anchor)
+        * Native language name (anchor)
+        * Language code
+* (no main row action)
+
+![](https://cldup.com/psRIXhuuZK.png)
+
+### Language overview
+
+An overview of all GlotPress projects' progress in a given language. I won't go into detail on this one as it's most likely going to be changed completely.
+
+**Features**
+* Breadcrumbs
+* Page title with language name
+
+**Project section**
+* Project name
+    * (project table)
+        * Number of strings
+        * Translation completion percentage
+        * Set/sub-project name (links directly to [Translations](#translations)) (anchor)
+        * Number of translated strings
+        * Number of fuzzy strings
+        * Number of untranslated strings
+        * Number of waiting strings
+
+(can't add screenshot here currently)
 
 ## Projects
 
 An overview of all current projects within the GlotPress install.
 
 **Features**
+* Breadcrumbs
 * List projects
     * Go to project ([Project](#project))
     * Edit project shortcut ([Project Edit Form](#project-edit))
@@ -35,6 +85,7 @@ An overview of all current projects within the GlotPress install.
 The overview of an individual project or sub-project, showing sub-projects and existing languages.
 
 **Features**
+* Breadcrumbs
 * Project/sub-project title
 * "Active" indication
 * Edit project ([Project Edit Form](#project-edit))
@@ -71,6 +122,7 @@ Project without Sub-Projects
 The form used to edit a project or sub-project.
 
 **Features**
+* Breadcrumbs
 * Title including current name
 * Name (text)
 * Slug (text)
@@ -92,6 +144,7 @@ The form used to edit a project or sub-project.
 The translation overview for a given project/sub-project + language (locale).
 
 **Features**
+* Breadcrumbs
 * Title including translation name
 * Edit translation set
 * Glossary OR create glossary link
@@ -166,7 +219,7 @@ The main table containing individual strings.
     * Current (green)
     * Waiting (yellow)
     * Fuzzy (orange)
-    * Old (purple)
+    * Old (pink)
     * With warnings (red left-hand line)
 
 ![](https://cldup.com/GZ3GEOHNyG.png)
@@ -177,7 +230,106 @@ The main table containing individual strings.
 **Translations Sort Form**
 ![](https://cldup.com/8170bB_92i.png)
 
-### Translation Submit Form
+## String
+
+Translation submit form and editing capabilities.
+
+**Features**
+
+*Collapsed*
+* Row color coding for translation status
+    * No translation (alternating grey/white)
+    * Current (green)
+    * Waiting (yellow)
+    * Fuzzy (orange)
+    * Old (pink)
+    * Rejected (red)
+* Warning (if string in any status has warnings) (red left border)
+* Select string (check)
+* Priority indicator (arrows, blank)
+* Original string (string)
+    * Context label
+* Translation
+    * Singular view (string, blank)
+        * Translation
+    * Plural view
+        * Singular translation (string, blank)
+        * Plural translation (string, blank)
+* Details (link to expand string)
+* Main row action: expand string with double-click
+
+*Expanded*
+* String(s)
+    * Singular view
+        * Original string
+            * Inline glossary highlights
+        * Current translation (if it exists)
+        * Translation (textarea, with current translation if it exists)
+        * Copy from original string (copies original string into translation textarea) (anchor)
+    * Plural view
+        * Singular
+            * Singular label
+            * Original string
+                * Inline glossary highlights
+            * Current translation (if it exists)
+            * Translation (textarea, with current translation if it exists)
+            * Copy from original string (copies original string into translation textarea) (anchor)
+        * Plural
+            * Plural label
+            * Original string
+                * Inline glossary highlights
+            * Current translation (if it exists)
+            * Translation (textarea, with current translation if it exists)
+            * Copy from original string (copies original string into translation textarea) (anchor)
+* Meta information
+    * Status
+        * Untranslated (if there's a no current translation)
+            * Untranslated (label)
+        * Current (if a translation exists and there's no new translation or fuzzy/warning status)
+            * Current (label)
+            * "- Reject" (reject translation) (button)
+        * Waiting (if there's a new translation suggested)
+            * Waiting (label)
+            * "+ Approve" (approve translation) (button)
+            * "- Reject" (reject translation) (button)
+        * Fuzzy (if the translation has generated a warning due to an updated string)
+            * Fuzzy (label)
+            * "+ Approve" (approve translation) (button)
+            * "- Reject" (reject translation) (button)
+        * Warning (if the translation has generated a warning due to an updated string that breaks code)
+            * Waiting (label)
+            * "+ Approve" (approve translation) (button)
+            * "- Reject" (reject translation) (button)
+        * Old (if the translation is obsoleted)
+            * Old (label)
+            * "+ Approve" (approve translation) (button)
+            * "- Reject" (reject translation) (button)
+        * Rejected (if suggested translation was rejected by a project editor)
+            * Rejected (label)
+            * "+ Approve" (approve translation) (button)
+    * Context
+        * Label (full string context)
+    * Comment
+        * Label (full string comment)
+    * Date added
+        * Date
+        * Time
+        * Time zone
+    * Translated by
+        * User display name, username (links to profile) (anchor)
+    * References
+        * (list of files and line numbers linking to files) (anchor)
+    * Priority of the original
+        * Normal/High priority/Low priority (label)
+    * More links
+        * Permalink to this translation (anchor)
+        * All translations of this original (list all old and current translations of string (anchor)
+* Warning description box
+    * Warning text (expected this, got this)
+    * Discard (anchor, submit)
+* Add translation OR Suggest new translation (submit)
+* Cancel (anchor)
+
 ![](https://cldup.com/jcVffmL_q8.png)
 
 ### Glossary for a Language
@@ -185,9 +337,6 @@ The main table containing individual strings.
 
 ### Glossary Entry Create Form
 ![](https://cldup.com/WekEUX8s2C.png)
-
-### Locales
-![](https://cldup.com/psRIXhuuZK.png)
 
 
 ## Design by other Tools/Platforms
