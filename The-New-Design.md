@@ -24,6 +24,10 @@ Gallery: https://cloudup.com/cnfG9qZlskz
 
 (Not sure what goes in a profile, will update this section.)
 
+## Profile (User)
+
+![](https://cldup.com/iJa1g_0ory.png)
+
 ## Locale
 
 An overview of all locales and languages for the entire GlotPress install.
