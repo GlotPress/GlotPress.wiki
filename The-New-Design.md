@@ -439,8 +439,6 @@ Gallery: https://cloudup.com/cAu_36T-Kx9
 #### Translations + Add Form
 ![](https://cldup.com/4jbcBXhuJw.png)
 
-### translate.wordpress.org
-
 
 ### Crowdin
 
