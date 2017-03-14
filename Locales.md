@@ -1,3 +1,5 @@
+## Resources for validating new locale requests
+
 <dt><dl><dt><a href="http://www.unicode.org/cldr/charts/26/index.html">CLDR Charts</a>
             </dt><dt><a href="http://cldr.unicode.org/development/updating-codes/update-languagescriptregion-subtags">Update Language/Script/Region Subtags - CLDR - Unicode Common Locale Data Repository</a>
             </dt><dt><a href="http://www.unicode.org/cldr/charts/26/supplemental/language_territory_information.html">Language-Territory Information</a>
