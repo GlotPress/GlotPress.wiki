@@ -15,7 +15,7 @@
             </dt><dt><a href="http://localization-guide.readthedocs.org/en/latest/">Localization Guide — Localization Guide 0.9.0 documentation</a>
             </dt><dt><a href="http://www.gnu.org/software/gettext/manual/html_node/gettext_150.html#Plural-forms">GNU gettext utilities Plural Forms</a>
             </dt><dt><a href="https://developer.mozilla.org/en-US/docs/Mozilla/Localization/Localization_and_Plurals#List_of_Plural_Rules">Mozilla List of Plural Rules</a>
-            </dt><dt><a href="https://www.facebook.com/translations/FacebookLocales.xml">Facebook Locales</a>
+            </dt><dt><a href="https://www.facebook.com/translations/FacebookLocales.xml">Facebook Locales</a> (<a href="https://cloudup.com/c3Wvl8SENGv">Mirror</a>)
             </dt><dt><a href="https://www.iso.org/obp/ui/#search">Country Codes</a>
             </dt><dt><a href="http://localization-guide.readthedocs.io/en/latest/l10n/pluralforms.html">Plural Forms — Localization Guide 0.9.0 documentation</a>
             </dt><dt><a href="http://unicode-table.com/en/">Unicode® character table</a>
